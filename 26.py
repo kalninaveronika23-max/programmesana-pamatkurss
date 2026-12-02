@@ -5,7 +5,7 @@ Mērķis: Skaitļu dueļa spēle, kas aprēķina varoņa iegūtos punktus.
 """
 vards = input("Ievadi varoņa vārdu: ")
 speks = int(input("Uzbrukuma spēks: "))
-veiksme = float(input("Veiksmes koeficients: "))
+veiksme = float(input("Veiksmes koeficients(piem., 1.2): "))
 
 #Aprēķina kopējos dueļa punktus, ņemot vērā spēku, veiksmi un sākuma bonusu. 
 rezultats = (speks ** 2) * veiksme + 10
