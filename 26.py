@@ -7,5 +7,6 @@ vards = input("Ievadi varoņa vārdu: ")
 speks = int(input("Uzbrukuma spēks: "))
 veiksme = float(input("Veiksmes koeficients: "))
 
+#Aprēķina kopējos dueļa punktus, ņemot vērā spēku, veiksmi un sākuma bonusu. 
 rezultats = (speks ** 2) * veiksme + 10
 print(f"{vards} duelī iegūst {rezultats:.1f} punktus!")")
