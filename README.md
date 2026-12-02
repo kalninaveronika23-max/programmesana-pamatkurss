@@ -1,6 +1,11 @@
 # Programmēšana - pamatkurss.
 **Svarīgi**
 Autors: **Veronika Kalniņa**
+## Piezīmes
+## Skaitļu duelītis
+* **Kā palaist:** Terminālī jāieraksta komanda `python 26.py` un jāievada prasītie dati.
+* **Formula:** `(speks ** 2) * veiksme + 10`
+* **Ergonomika:** Darba vietu iekārtoju tā, lai ekrāns atrastos acu augstumā un mugura būtu taisna.
 ## Kā palaist.
 - Atver failu.
 - Nospied Run Python File.
