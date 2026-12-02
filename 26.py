@@ -1,8 +1,11 @@
 """
 Autors: Veronika Kalniņa
 Datums: 02.12.26
-Mērķis: 
+Mērķis: Skaitļu dueļa spēle, kas aprēķina varoņa iegūtos punktus.
 """
 vards = input("Ievadi varoņa vārdu: ")
 speks = int(input("Uzbrukuma spēks: "))
 veiksme = float(input("Veiksmes koeficients: "))
+
+rezultats = (speks ** 2) * veiksme + 10
+print(f"{vards} duelī iegūst {rezultats:.1f} punktus!")")
