@@ -9,4 +9,4 @@ veiksme = float(input("Veiksmes koeficients(piem., 1.2): "))
 
 #Aprēķina kopējos dueļa punktus, ņemot vērā spēku, veiksmi un sākuma bonusu. 
 rezultats = (speks ** 2) * veiksme + 10
-print(f"{vards} duelī iegūst {rezultats:.1f} punktus!")")
+print(f"{vards} duelī iegūst {rezultats:.1f} punktus!")
