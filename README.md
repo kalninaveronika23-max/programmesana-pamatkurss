@@ -49,6 +49,6 @@ Tas ir tāpēc, ka formula izmanto kāpināšanu kvadrātā ($2^2 = 4$). Ja līm
 * **Snake Case:** Python standarts Variables (mainīgo) nosaukumiem. Visi burti ir mazie un vārdus atdala ar apakšsvītru.
 * **PEP 8:** Oficiālā Python stila rokasgrāmata. Viens no galvenajiem noteikumiem: vienmēr lieto atstarpes ap operatoriem.
 * **Docstrings (Dokumentācijas virknes) """ :** Vairāku rindu komentāri faila sākumā vai funkcijās, lai aprakstītu kopējo mērķi un autorību. 
-# 3.1 Zarošanās
+## 3.1 Zarošanās
 * Vienādības zīme `=` piešķir vērtību mainīgajam, bet `==` salīdzina divas vērtības.
 * Zīme `=` pie `>` (piemēram, `>=`) iekļauj arī pašu robežvērtību nosacījumā.
